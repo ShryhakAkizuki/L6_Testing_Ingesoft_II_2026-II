@@ -1,5 +1,7 @@
 # Prestamos-2 — Laboratorio 6: Testing
 
+![CI](https://github.com/ShryhakAkizuki/L6_Testing_Ingesoft_II_2026-II/actions/workflows/ci.yml/badge.svg)
+
 Proyecto del Laboratorio 6 (Testing) de Ingeniería de Software II, UNAL.
 Dominio: préstamo de equipos. Maven multi-módulo con los módulos `domain` y
 `data` (el módulo `data` depende de `domain`).
