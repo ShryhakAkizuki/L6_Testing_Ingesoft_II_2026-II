@@ -23,7 +23,8 @@ jobs:
       - name: Verificar enmascaramiento de secreto
         env:
           JWT_SECRET: ${{ secrets.JWT_SECRET }}
-        run: echo "Valor del secreto: $JWT_SECRET"
+        run: |
+          echo "Valor del secreto: $JWT_SECRET"
 
   build:
     needs: test
