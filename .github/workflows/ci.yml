@@ -24,6 +24,14 @@ jobs:
           JWT_SECRET: ${{ secrets.JWT_SECRET }}
         run: |
           echo "Valor del secreto: $JWT_SECRET"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: reportes
+          path: |
+            domain/target/site/jacoco/
+            data/target/site/jacoco/
+
 
   build:
     needs: test
