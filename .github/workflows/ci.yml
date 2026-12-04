@@ -2,7 +2,6 @@ name: CI
 
 on:
   push:
-    branches: [main]
   pull_request:
 
 jobs:
@@ -19,7 +18,7 @@ jobs:
           java-version: ${{ matrix.java }}
           cache: maven
       - run: java -version
-      - run: mvn -B test
+      - run: mvn -B verify
       - name: Verificar enmascaramiento de secreto
         env:
           JWT_SECRET: ${{ secrets.JWT_SECRET }}
